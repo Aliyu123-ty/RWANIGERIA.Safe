@@ -1,5 +1,5 @@
 # RWANIGERIA.Safe
-RWANIGERIA – Building Trust in Nigeria’s Real Estate RWANIGERIA links global investors with Nigerian property owners, ensuring safe and transparent transactions. By using blockchain, lawyer verification, escrow, and local payment tools, we eliminate fraud, authenticate documents, and restore trust in Nigeria’s real estate market.
+RWANIGERIA – Building Trust in Nigeria’s Real Estate RWANIGERIA links global investors with Nigerian property owners, ensuring safe and transparent transactions. By using blockchain, lawyer verification, escrow and local payment tools, we eliminate fraud, authenticate documents and restore trust in Nigeria’s real estate market.
 ## 1. What We Do
 - Connect global RWA investors with Nigerian property owners  
 - Verify documents and manage escrow  
@@ -8,8 +8,8 @@ RWANIGERIA – Building Trust in Nigeria’s Real Estate RWANIGERIA links global
 
 
 ## 2. Our Role
-- **RWA (Real World Assets):** Tokenize properties, fractionalize ownership, and manage global investor pool  
-- **RWANIGERIA:** Source genuine properties, verify documents, manage escrow, and handle rent collection  
+- **RWA (Real World Assets):** Tokenize properties, fractionalize ownership and manage global investor pool  
+- **RWANIGERIA:** Source genuine properties, verify documents, manage escrow and handle rent collection  
 
 
 
